@@ -1,0 +1,16 @@
+# Compiled binaries
+search_engine
+search_engine.exe
+*.o
+*.out
+
+# Build directories
+build/
+bin/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

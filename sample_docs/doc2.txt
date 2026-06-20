@@ -1,0 +1,3 @@
+Search engines like Google use complex algorithms to rank web pages.
+An inverted index is a core data structure used in search engines.
+Ranking algorithms often use TF-IDF or more advanced techniques like PageRank.

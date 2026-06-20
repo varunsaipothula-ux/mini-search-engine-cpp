@@ -1,0 +1,3 @@
+Information retrieval is the science of searching for information in documents.
+A search engine indexes documents so that queries can be answered quickly.
+TF-IDF and inverted indexes are fundamental concepts in information retrieval.
